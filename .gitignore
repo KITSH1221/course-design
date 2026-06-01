@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+database.db
+.env
+.venv/
+venv/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large model weights (excluded from git)
+saved_models/**/*.safetensors
+saved_models/**/*.pt
+saved_models/**/*.bin
+training/checkpoints/**/*.safetensors
+training/checkpoints/**/*.pt
+training/checkpoints/bilstm/
+training/checkpoints/lstm/
+
+# Large datasets
+data/*.csv
